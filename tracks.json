@@ -1,0 +1,272 @@
+[
+  {
+    "id": "acoustic",
+    "name": "Acoustic",
+    "tracks": [
+      {
+        "title": "acoustic1",
+        "file": "acoustic/acoustic1.mp3",
+        "duration": "2:29",
+        "seconds": 149
+      },
+      {
+        "title": "acoustic2",
+        "file": "acoustic/acoustic2.mp3",
+        "duration": "2:35",
+        "seconds": 155
+      },
+      {
+        "title": "acoustic3",
+        "file": "acoustic/acoustic3.mp3",
+        "duration": "2:53",
+        "seconds": 173
+      }
+    ]
+  },
+  {
+    "id": "electronic",
+    "name": "Electronic",
+    "tracks": [
+      {
+        "title": "electronic1",
+        "file": "electronic/electronic1.mp3",
+        "duration": "5:48",
+        "seconds": 348
+      },
+      {
+        "title": "electronic2",
+        "file": "electronic/electronic2.mp3",
+        "duration": "4:35",
+        "seconds": 275
+      },
+      {
+        "title": "electronic3",
+        "file": "electronic/electronic3.mp3",
+        "duration": "5:09",
+        "seconds": 309
+      }
+    ]
+  },
+  {
+    "id": "liveJams",
+    "name": "Live Jams",
+    "tracks": [
+      {
+        "title": "17ShadesofBlack",
+        "file": "liveJams/17ShadesofBlack.mp3",
+        "duration": "2:33",
+        "seconds": 153
+      },
+      {
+        "title": "Behind theCastle",
+        "file": "liveJams/Behind theCastle.mp3",
+        "duration": "3:41",
+        "seconds": 221
+      },
+      {
+        "title": "Calamity",
+        "file": "liveJams/Calamity.mp3",
+        "duration": "5:16",
+        "seconds": 316
+      },
+      {
+        "title": "DailyDread",
+        "file": "liveJams/DailyDread.mp3",
+        "duration": "5:57",
+        "seconds": 357
+      },
+      {
+        "title": "Derailed",
+        "file": "liveJams/Derailed.mp3",
+        "duration": "3:36",
+        "seconds": 216
+      },
+      {
+        "title": "Desolation",
+        "file": "liveJams/Desolation.mp3",
+        "duration": "5:30",
+        "seconds": 330
+      },
+      {
+        "title": "Drive-by 0703",
+        "file": "liveJams/Drive-by 0703.mp3",
+        "duration": "7:05",
+        "seconds": 425
+      },
+      {
+        "title": "Dying Rack 0303",
+        "file": "liveJams/Dying Rack 0303.mp3",
+        "duration": "13:34",
+        "seconds": 814
+      },
+      {
+        "title": "Forward Looking 0303",
+        "file": "liveJams/Forward Looking 0303.mp3",
+        "duration": "6:05",
+        "seconds": 365
+      },
+      {
+        "title": "Halfpipe Full 0403",
+        "file": "liveJams/Halfpipe Full 0403.mp3",
+        "duration": "6:49",
+        "seconds": 409
+      },
+      {
+        "title": "IdRatherDateChewbacca",
+        "file": "liveJams/IdRatherDateChewbacca.mp3",
+        "duration": "3:01",
+        "seconds": 181
+      },
+      {
+        "title": "IdRatherDateChewbaccaII",
+        "file": "liveJams/IdRatherDateChewbaccaII.mp3",
+        "duration": "5:43",
+        "seconds": 343
+      },
+      {
+        "title": "IThinkImBeingFollowed",
+        "file": "liveJams/IThinkImBeingFollowed.mp3",
+        "duration": "0:29",
+        "seconds": 29
+      },
+      {
+        "title": "LasVegas",
+        "file": "liveJams/LasVegas.mp3",
+        "duration": "8:42",
+        "seconds": 522
+      },
+      {
+        "title": "Lift 0403",
+        "file": "liveJams/Lift 0403.mp3",
+        "duration": "10:45",
+        "seconds": 645
+      },
+      {
+        "title": "OnaTrek",
+        "file": "liveJams/OnaTrek.mp3",
+        "duration": "7:52",
+        "seconds": 472
+      },
+      {
+        "title": "Radiate",
+        "file": "liveJams/Radiate.mp3",
+        "duration": "7:28",
+        "seconds": 448
+      },
+      {
+        "title": "Ricochet 0303",
+        "file": "liveJams/Ricochet 0303.mp3",
+        "duration": "7:41",
+        "seconds": 461
+      },
+      {
+        "title": "TheCaboose",
+        "file": "liveJams/TheCaboose.mp3",
+        "duration": "8:11",
+        "seconds": 491
+      },
+      {
+        "title": "Todds Wet Dream",
+        "file": "liveJams/Todds Wet Dream.mp3",
+        "duration": "5:32",
+        "seconds": 332
+      },
+      {
+        "title": "Two Chords",
+        "file": "liveJams/Two Chords.mp3",
+        "duration": "8:41",
+        "seconds": 521
+      }
+    ]
+  },
+  {
+    "id": "rock",
+    "name": "Rock",
+    "tracks": [
+      {
+        "title": "calamity_draft",
+        "file": "rock/calamity_draft.mp3",
+        "duration": "4:06",
+        "seconds": 246
+      },
+      {
+        "title": "Chronic 1101",
+        "file": "rock/Chronic 1101.mp3",
+        "duration": "4:25",
+        "seconds": 265
+      },
+      {
+        "title": "dudes_2019-03-12",
+        "file": "rock/dudes_2019-03-12.mp3",
+        "duration": "2:56",
+        "seconds": 176
+      },
+      {
+        "title": "Exit Strategy 0106 one",
+        "file": "rock/Exit Strategy 0106 one.mp3",
+        "duration": "4:18",
+        "seconds": 258
+      },
+      {
+        "title": "firstInALongTime",
+        "file": "rock/firstInALongTime.mp3",
+        "duration": "3:00",
+        "seconds": 180
+      },
+      {
+        "title": "Lust 0700",
+        "file": "rock/Lust 0700.mp3",
+        "duration": "6:51",
+        "seconds": 411
+      },
+      {
+        "title": "makalu_structure",
+        "file": "rock/makalu_structure.mp3",
+        "duration": "3:43",
+        "seconds": 223
+      },
+      {
+        "title": "May 2006",
+        "file": "rock/May 2006.mp3",
+        "duration": "5:05",
+        "seconds": 305
+      },
+      {
+        "title": "Moonlight 0402",
+        "file": "rock/Moonlight 0402.mp3",
+        "duration": "4:38",
+        "seconds": 278
+      },
+      {
+        "title": "New York 1101",
+        "file": "rock/New York 1101.mp3",
+        "duration": "5:46",
+        "seconds": 346
+      },
+      {
+        "title": "perimeter four 071709-Master",
+        "file": "rock/perimeter four 071709-Master.mp3",
+        "duration": "4:05",
+        "seconds": 245
+      },
+      {
+        "title": "pop song eight 032909-Master",
+        "file": "rock/pop song eight 032909-Master.mp3",
+        "duration": "2:54",
+        "seconds": 174
+      },
+      {
+        "title": "Pork Lovin'",
+        "file": "rock/Pork Lovin'.mp3",
+        "duration": "3:21",
+        "seconds": 201
+      },
+      {
+        "title": "Unite",
+        "file": "rock/Unite.mp3",
+        "duration": "2:02",
+        "seconds": 122
+      }
+    ]
+  }
+]
